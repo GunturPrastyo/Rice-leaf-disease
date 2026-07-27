@@ -1,0 +1,38 @@
+Misclassified Images:
+Filename: early blight_segmented_15.jpg, Actual: early blight, Predicted: late blight
+Filename: early blight_segmented_21.jpg, Actual: early blight, Predicted: late blight
+Filename: early blight_segmented_30.jpg, Actual: early blight, Predicted: late blight
+Filename: early blight_segmented_36.jpg, Actual: early blight, Predicted: late blight
+Filename: early blight_segmented_37.jpg, Actual: early blight, Predicted: late blight
+Filename: early blight_segmented_62.jpg, Actual: early blight, Predicted: late blight
+Filename: early blight_segmented_76.jpg, Actual: early blight, Predicted: late blight
+Filename: early blight_segmented_77.jpg, Actual: early blight, Predicted: late blight
+Filename: early blight_segmented_83.jpg, Actual: early blight, Predicted: late blight
+Filename: early blight_segmented_84.jpg, Actual: early blight, Predicted: late blight
+Filename: early blight_segmented_90.jpg, Actual: early blight, Predicted: late blight
+Filename: healthy_segmented_0.jpg, Actual: healthy, Predicted: late blight
+Filename: healthy_segmented_1.jpg, Actual: healthy, Predicted: early blight
+Filename: healthy_segmented_10.jpg, Actual: healthy, Predicted: late blight
+Filename: healthy_segmented_11.jpg, Actual: healthy, Predicted: early blight
+Filename: healthy_segmented_12.jpg, Actual: healthy, Predicted: early blight
+Filename: healthy_segmented_13.jpg, Actual: healthy, Predicted: early blight
+Filename: healthy_segmented_14.jpg, Actual: healthy, Predicted: early blight
+Filename: healthy_segmented_2.jpg, Actual: healthy, Predicted: early blight
+Filename: healthy_segmented_3.jpg, Actual: healthy, Predicted: late blight
+Filename: healthy_segmented_4.jpg, Actual: healthy, Predicted: late blight
+Filename: healthy_segmented_5.jpg, Actual: healthy, Predicted: late blight
+Filename: healthy_segmented_6.jpg, Actual: healthy, Predicted: late blight
+Filename: healthy_segmented_7.jpg, Actual: healthy, Predicted: late blight
+Filename: healthy_segmented_8.jpg, Actual: healthy, Predicted: late blight
+Filename: healthy_segmented_9.jpg, Actual: healthy, Predicted: early blight
+Filename: late blight_segmented_20.jpg, Actual: late blight, Predicted: early blight
+Filename: late blight_segmented_37.jpg, Actual: late blight, Predicted: early blight
+Filename: late blight_segmented_4.jpg, Actual: late blight, Predicted: early blight
+Filename: late blight_segmented_40.jpg, Actual: late blight, Predicted: early blight
+Filename: late blight_segmented_43.jpg, Actual: late blight, Predicted: early blight
+Filename: late blight_segmented_51.jpg, Actual: late blight, Predicted: early blight
+Filename: late blight_segmented_52.jpg, Actual: late blight, Predicted: early blight
+Filename: late blight_segmented_63.jpg, Actual: late blight, Predicted: early blight
+Filename: late blight_segmented_67.jpg, Actual: late blight, Predicted: early blight
+Filename: late blight_segmented_87.jpg, Actual: late blight, Predicted: early blight
+Filename: late blight_segmented_90.jpg, Actual: late blight, Predicted: early blight

@@ -1,0 +1,12 @@
+Misclassified Images:
+Filename: blast_segmented_10.jpg, Actual: blast, Predicted: blight
+Filename: blast_segmented_12.jpg, Actual: blast, Predicted: tungro
+Filename: blast_segmented_7.jpg, Actual: blast, Predicted: tungro
+Filename: blight_segmented_0.jpg, Actual: blight, Predicted: tungro
+Filename: blight_segmented_1.jpg, Actual: blight, Predicted: tungro
+Filename: blight_segmented_3.jpg, Actual: blight, Predicted: tungro
+Filename: blight_segmented_5.jpg, Actual: blight, Predicted: tungro
+Filename: tungro_segmented_10.jpg, Actual: tungro, Predicted: blast
+Filename: tungro_segmented_15.jpg, Actual: tungro, Predicted: blast
+Filename: tungro_segmented_7.jpg, Actual: tungro, Predicted: blast
+Filename: tungro_segmented_9.jpg, Actual: tungro, Predicted: blast

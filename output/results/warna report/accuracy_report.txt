@@ -1,0 +1,9 @@
+              precision    recall  f1-score   support
+
+early blight       0.92      0.90      0.91       100
+     healthy       0.75      0.40      0.52        15
+ late blight       0.85      0.93      0.89       100
+
+    accuracy                           0.88       215
+   macro avg       0.84      0.74      0.77       215
+weighted avg       0.88      0.88      0.87       215
